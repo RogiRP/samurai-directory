@@ -9,7 +9,7 @@
     "dev": "node --watch index.js",
     "build:frontend": "cd frontend && npm install && npm run build",
     "lint": "eslint .",
-    "test": "cross-env NODE_OPTIONS=--experimental-vm-modules npx jest --testPathPatterns=tests"
+    "test": "cross-env NODE_OPTIONS=--experimental-vm-modules npx jest"
   },
   "dependencies": {
     "cors": "^2.8.5",

@@ -1,21 +1,31 @@
-import js from '@eslint/js'
-import globals from 'globals'
+import js from "@eslint/js";
+import globals from "globals";
 
 export default [
+  {
+    ignores: ["frontend/**", "node_modules/**"],
+  },
   js.configs.recommended,
   {
-    files: ['**/*.js'],
-    ignores: ['frontend/**'],
+    files: ["**/*.js"],
     languageOptions: {
-      ecmaVersion: 'latest',
-      sourceType: 'module',
+      ecmaVersion: "latest",
+      sourceType: "module",
       globals: {
-        ...globals.node
-      }
+        ...globals.node,
+      },
     },
     rules: {
-      'no-console': 'off',
-      'no-unused-vars': 'error'
-    }
-  }
-]
+      "no-console": "off",
+      "no-unused-vars": "error",
+    },
+  },
+  {
+    files: ["tests/**/*.js"],
+    languageOptions: {
+      globals: {
+        ...globals.jest,
+      },
+    },
+  },
+];
