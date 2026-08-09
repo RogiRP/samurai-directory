@@ -14,17 +14,17 @@ const SamuraiForm = ({ onAdd }) => {
   };
 
   return (
-    <form onSubmit={handleSubmit}>
-      <div>
-        name:{" "}
+    <form className="samurai-form" onSubmit={handleSubmit}>
+      <div className="samurai-form-row">
+        <label>name</label>
         <input value={name} onChange={(event) => setName(event.target.value)} />
       </div>
-      <div>
-        clan:{" "}
+      <div className="samurai-form-row">
+        <label>clan</label>
         <input value={clan} onChange={(event) => setClan(event.target.value)} />
       </div>
-      <div>
-        weapon:{" "}
+      <div className="samurai-form-row">
+        <label>weapon</label>
         <input
           value={weapon}
           onChange={(event) => setWeapon(event.target.value)}

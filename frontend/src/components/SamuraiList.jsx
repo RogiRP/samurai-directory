@@ -1,9 +1,14 @@
 const SamuraiList = ({ samurais, onDelete }) => {
   return (
-    <ul>
+    <ul className="samurai-list">
       {samurais.map((samurai) => (
-        <li key={samurai.id}>
-          {samurai.name} — {samurai.clan} — {samurai.weapon}{" "}
+        <li className="samurai-card" key={samurai.id}>
+          <div className="samurai-info">
+            <span className="samurai-name">{samurai.name}</span>
+            <span className="samurai-meta">
+              {samurai.clan} clan — {samurai.weapon}
+            </span>
+          </div>
           <button onClick={() => onDelete(samurai.id)}>delete</button>
         </li>
       ))}
