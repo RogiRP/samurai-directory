@@ -1,4 +1,4 @@
-let samurais = [
+let initialSamurais = [
   {
     id: 1,
     name: "Miyamoto Musashi",
@@ -8,6 +8,8 @@ let samurais = [
   { id: 2, name: "Date Masamune", clan: "Date", weapon: "Katana" },
   { id: 3, name: "Tomoe Gozen", clan: "Minamoto", weapon: "Naginata" },
 ];
+
+let samurais = [...initialSamurais];
 
 const getAll = () => samurais;
 
@@ -33,4 +35,8 @@ const update = (id, updatedSamurai) => {
   return getById(id);
 };
 
-export default { getAll, getById, create, remove, update };
+const resetToInitial = () => {
+  samurais = [...initialSamurais];
+};
+
+export default { getAll, getById, create, remove, update, resetToInitial };
