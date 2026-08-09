@@ -23,11 +23,12 @@ const App = () => {
   };
 
   return (
-    <div>
-      <h1>Samurai Directory</h1>
-      <h2>Add a new samurai</h2>
+    <div className="app">
+      <h1 className="app-title">侍 Samurai Directory</h1>
+      <p className="app-subtitle">A record of honored warriors</p>
+      <h2 className="section-title">Add a new samurai</h2>
       <SamuraiForm onAdd={addSamurai} />
-      <h2>Samurais</h2>
+      <h2 className="section-title">Samurais</h2>
       <SamuraiList samurais={samurais} onDelete={deleteSamurai} />
     </div>
   );
