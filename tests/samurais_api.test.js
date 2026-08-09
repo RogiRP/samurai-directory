@@ -1,4 +1,3 @@
-import { jest } from "@jest/globals";
 import supertest from "supertest";
 import app from "../app.js";
 import samurais from "../utils/samurais.js";
